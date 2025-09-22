@@ -1,0 +1,6 @@
+Receipt Printer Program
+
+- Give the user a menu of food items to order
+- Each item is added to the total
+- When done ordering, tax is added
+- Print out a receipt of the charges and amount due
